@@ -2,7 +2,13 @@ import sqlite3
 import re
 import os
 
-LOG_FILE = "logs/system.log"
+LOG_TYPE_SYSTEM = False
+
+if LOG_TYPE_SYSTEM:
+    LOG_FILE = "/var/log/syslog"
+else:
+    LOG_FILE = "logs/system.log"
+
 DB_FILE = "db/incidents.db"
 
 # --- Setup DB ---
