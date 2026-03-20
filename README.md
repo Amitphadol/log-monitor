@@ -14,9 +14,17 @@ A Python-based log monitoring tool built as DevOps practice.
 - SQLite3
 - Bash / Unix shell
 
-## How to run
-```bash
-python3 monitor.py   # parse and load logs
-python3 query.py     # query and display results
-./parse_logs.sh      # shell grep summary
+## Files
 
+- **monitor.py**: Downloads logs from Loghub, parses and classifies log lines, and stores incidents in a SQLite3 database.
+- **query.py**: Queries the database and displays results.
+- **customize_monitor.py**: A Python script for customizing log monitoring.
+- **parse_logs.sh**: A Unix shell script for quick log grepping.
+
+## How to run
+The tool can be run in two modes: local log file mode and system log mode. In local log file mode, the tool will parse the log file passed as an argument. In system log mode, the tool will download the latest system logs from Loghub and parse them.
+
+To run the tool in local log file mode, set the LOG_TYPE_SYSTEM variable to True in the **monitor.py** script:
+
+## Author
+- Amit Pramod Phad - Practice - Done
