@@ -2,7 +2,7 @@ import sqlite3
 import re
 import os
 
-LOG_TYPE_SYSTEM = False
+LOG_TYPE_SYSTEM = True
 
 if LOG_TYPE_SYSTEM:
     LOG_FILE = "/var/log/syslog"
